@@ -5,9 +5,9 @@
 ### HTML
 
 #### Syntax
-* attributes
-  * `id`
-  * `class`
+* attributes— extra information describing an HTML element
+  * `id`— a unique identifier for an element (CSS selector: `#elementId`).
+  * `class`— a label for an element to distinguish it from other elements (CSS selector: `.className`).
 
 #### Content elements
 * `h1`, `h2`, `h3`— first, second, and third level headings (page and section titles).
