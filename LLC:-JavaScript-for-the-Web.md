@@ -6,8 +6,8 @@
 
 #### Syntax
 * attributes
-** `id`
-** `class`
+* * `id`
+* * `class`
 
 #### Content elements
 * `h1`, `h2`, `h3`— first, second, and third level headings (page and section titles).
