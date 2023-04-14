@@ -7,8 +7,6 @@
 * Finished project: [https://bit.ly/llc-jsweb-demo](https://bit.ly/llc-jsweb-demo)
 * Learner references (this page): [https://bit.ly/llc-jsweb-refs](https://bit.ly/llc-jsweb-refs)
 
-***
-
 ## Learner References
 
 ### HTML
