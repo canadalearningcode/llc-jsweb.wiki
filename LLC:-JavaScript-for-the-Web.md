@@ -15,10 +15,13 @@
 * `span`, `mark`— selection of text within a larger block to highlight or modify it.
 * `ul`— conatiner for an unordered (bulleted) list
   * `li`— individual list items in a list.
+* `img`— an element for displaying images
 
 #### Sectioning elements
 * `header`— a container for the header of a web page or of a section on a web page.
 * `section`— a container to group together related content and elements.
 * `main`— a container for the main content of a web page.
+
+***
 
 ### CSS
