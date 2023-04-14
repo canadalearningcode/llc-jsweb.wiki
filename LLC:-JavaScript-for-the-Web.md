@@ -12,6 +12,7 @@
 ### HTML
 
 #### Syntax
+* elements— web pages are made of elements which determine structure and content. 
 * attributes— extra information describing an HTML element
   * `id`— a unique identifier for an element (CSS selector: `#elementId`).
   * `class`— a label for an element to distinguish it from other elements (CSS selector: `.className`).
@@ -32,3 +33,10 @@
 ***
 
 ### CSS
+
+#### Selectors
+* `element type`— the name of the element (CSS selector: `elementName`, e.g.: `h2`, `section`)
+* `id`— a unique identifier for an element (CSS selector: `#elementId`).
+* `class`— a label for an element to distinguish it from other elements (CSS selector: `.className`).
+* `descendant`— an element contained inside another element (CSS selctor: `parentElement descendantElement`), e.g.: 
+  * `section header`— selects `header` elements that are inside `section` elements. 
