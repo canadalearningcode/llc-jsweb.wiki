@@ -4,4 +4,8 @@
 
 ### HTML
 
+#### Content elements
+
+#### Sectioning elements
+
 ### CSS
