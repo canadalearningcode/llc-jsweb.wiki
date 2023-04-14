@@ -20,7 +20,7 @@
 #### Content elements
 * `h1`, `h2`, `h3`— first, second, and third level headings (page and section titles).
 * `p`— a container for text (short for 'paragraph' but can be any block of text).
-* `span`, `mark`— selection of text within a larger block to highlight or modify it.
+* `span`, `mark`, `strong`, `em`— selection of text within a larger block to highlight, emphasize, or modify it.
 * `ul`— conatiner for an unordered (bulleted) list
   * `li`— individual list items in a list.
 * `img`— an element for displaying images
@@ -34,9 +34,12 @@
 
 ### CSS
 
+#### Concepts
+* `rule`— styling that is applied to an element.
+
 #### Selectors
-* `element type`— the name of the element (CSS selector: `elementName`, e.g.: `h2`, `section`)
-* `id`— a unique identifier for an element (CSS selector: `#elementId`).
-* `class`— a label for an element to distinguish it from other elements (CSS selector: `.className`).
-* `descendant`— an element contained inside another element (CSS selctor: `parentElement descendantElement`), e.g.: 
+* `element type`— the name of the element (syntax: `elementName`, e.g.: `h2`, `section`)
+* `id`— a unique identifier for an element (syntax: `#elementId`).
+* `class`— a label for an element to distinguish it from other elements (syntax: `.className`).
+* `descendant`— an element contained inside another element (syntax: `parentElement descendantElement`), e.g.: 
   * `section header`— selects `header` elements that are inside `section` elements. 
