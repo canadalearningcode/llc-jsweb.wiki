@@ -36,11 +36,13 @@
 
 #### Concepts
 * `rule`— styling that is applied to an element.
-* `class`— styling that is applied to elements with a specified class, e.g.: 
-    .dark {
-    background-color: darkslategrey;
-    color: white;
-    }
+* `class`— styling that is applied to elements with a specified class, e.g.:
+```css
+.dark {
+  background-color: darkslategrey;
+  color: white;
+}
+```
 
 #### Selectors
 * `element type`— the name of the element (syntax: `elementName`, e.g.: `h2`, `section`)
