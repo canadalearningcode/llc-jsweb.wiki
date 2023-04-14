@@ -1,4 +1,10 @@
 ## Information
+* Current version: `2.0.0-a.2`
+
+### Links
+* Slides: [https://bit.ly/llc-jsweb](https://bit.ly/llc-jsweb)
+* IDE / Learner project: [https://bit.ly/llc-jsweb-ide](https://bit.ly/llc-jsweb-ide)
+* Finished project: [https://bit.ly/llc-jsweb-demo](https://bit.ly/llc-jsweb-demo)
 
 ## Learner References
 
