@@ -61,6 +61,8 @@
 
 ## JavaScript
 
+
+
 ### Exercise 0
 ```js
 console.log('some message');
@@ -72,6 +74,7 @@ document.querySelector('someSelector');
 ```
 
 ### Exercise 2
+Pre-made CSS classes to use: `picked`, `hidden`, `fun`.
 An element's `classList` property contains a list of its classes.
 * `add('classToAdd')`—adds `classToAdd` to the `classList`. If it is already there, nothing happens
 * `remove('classToRemove')`—removes `classToRemove` from the `classList`. If it isn't there, nothing happens.
@@ -86,9 +89,10 @@ document.querySelector('someSelector').classList.toggle('classToToggle');
 ```
 
 ### Exercise 3
+Pre-made CSS classes to use: `hidden`, `transparent`, `fun`.
 * Variables are created (__declared__) using the `let` keyword, followed by another word which beocmes the variable's name.
 * Variables are start with an `undefined` value and are assigned values using the assignment operator, `=`.
-* Declaring a variable and assigning it a value in one statement is called __initializing__:
+* Using a single statement to both declare a variable and assign it a value is called __initializing__:
 ```js
 let newVariable = valueOfVariable;
 ```
