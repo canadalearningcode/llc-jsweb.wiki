@@ -73,19 +73,15 @@ document.querySelector('someSelector');
 
 ### Exercise 2
 An element's `classList` property contains a list of its classes.
+* `add('classToAdd')`—adds `classToAdd` to the `classList`. If it is already there, nothing happens
+* `remove('classToRemove')`—removes `classToRemove` from the `classList`. If it isn't there, nothing happens.
+* `toggle('classToToggle')`—if `classToToggle` is in the `classList`, it is removed; if `classToToggle` isn't there, it is added.
+
 ```js
 document.querySelector('someSelector').classList;
-```
-* `add('classToAdd')`
-```js
+
 document.querySelector('someSelector').classList.add('classToAdd');
-```
-* `remove('classToRemove')`
-```js
 document.querySelector('someSelector').classList.remove('classToRemove');
-```
-* `toggle('classToToggle')`
-```js
 document.querySelector('someSelector').classList.toggle('classToToggle');
 ```
 
