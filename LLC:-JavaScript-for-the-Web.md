@@ -62,29 +62,29 @@
 
 ***
 
-## JavaScript
+### JavaScript
 
-### Syntax & concepts
+#### Syntax & concepts
 
-### Exercises
+## Exercises
 
-#### Exercise 0
+### Exercise 0
 ```js
 console.log('some message');
 ```
 
-#### Exercise 1
+### Exercise 1
 ```js
 document.querySelector('someSelector');
 ```
 
-#### Exercise 2
+### Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
 
 An element's `classList` property contains a list of its classes.
-* `add('classToAdd')`—adds `classToAdd` to the `classList`. If it is already there, nothing happens
-* `remove('classToRemove')`—removes `classToRemove` from the `classList`. If it isn't there, nothing happens.
-* `toggle('classToToggle')`—if `classToToggle` is in the `classList`, it is removed; if `classToToggle` isn't there, it is added.
+* `add('classToAdd')`— adds `classToAdd` to the `classList`. If it is already there, nothing happens
+* `remove('classToRemove')`— removes `classToRemove` from the `classList`. If it isn't there, nothing happens.
+* `toggle('classToToggle')`— if `classToToggle` is in the `classList`, it is removed; if `classToToggle` isn't there, it is added.
 
 ```js
 document.querySelector('someSelector').classList;
@@ -94,7 +94,7 @@ document.querySelector('someSelector').classList.remove('classToRemove');
 document.querySelector('someSelector').classList.toggle('classToToggle');
 ```
 
-#### Exercise 3
+### Exercise 3
 _Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
 * Variables are created (_declared_) using the `let` keyword, followed by another word which beocmes the variable's name.
 * Variables are start with an `undefined` value and are assigned values using the assignment operator, `=`.
@@ -103,7 +103,17 @@ _Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
 let newVariable = valueOfVariable;
 ```
 
-#### Exercise 4
-An _array_ is an ordered collection of data.
-*
+### Exercise 4
+An _array_ is an ordered collection of data. A `NodeList` isn't an array, but it behaves similarly enough for our purposes.
+* `document.querySelectorAll('someSelector')`
+* `myArray[index]`— retrieves an element from `myArray` in the position specified specified by `index` inside the square brackets (`[]`)
+
+### Exercise 5
+`for` loop syntax to loop through an array or list (e.g., `myArray`):
+```js
+for (let index = 0; index < myArray.length; index = index + 1) {
+ // code to repeat
+}
+```
+
 
