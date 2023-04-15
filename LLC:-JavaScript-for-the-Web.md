@@ -7,6 +7,9 @@
 * Finished project: [https://bit.ly/llc-jsweb-demo](https://bit.ly/llc-jsweb-demo)
 * Learner references (this page): [https://bit.ly/llc-jsweb-refs](https://bit.ly/llc-jsweb-refs)
 
+### Extras
+* DOM Visualizer: [https://codepen.io/clcjonathan/pen/NWOGZGL](https://codepen.io/clcjonathan/pen/NWOGZGL)
+
 ## Learner Language References
 
 ### HTML
