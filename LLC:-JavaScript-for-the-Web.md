@@ -56,6 +56,9 @@
 * `class`— a label for an element to distinguish it from other elements (syntax: `.className`).
 * `descendant`— an element contained inside another element (syntax: `parentElement descendantElement`), e.g.: 
   * `section header`— selects `header` elements that are inside `section` elements.
+* `child`—a descendant element that is _directly related_ to its parent, i.e., _not_ the child of a child of the parent. (syntax: `parentElement > childElement`), e.g.:
+  * `main section` will select 6 elements: all the top-level `section` elements (5), _plus_ one `section` element that is contained within one of the sections.
+  * `main > section` will select 5 elements: only `section` elements that are direct descendants of `main`.
 
 ***
 
@@ -74,7 +77,8 @@ document.querySelector('someSelector');
 ```
 
 ### Exercise 2
-Pre-made CSS classes to use: `picked`, `hidden`, `fun`.
+_Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
+
 An element's `classList` property contains a list of its classes.
 * `add('classToAdd')`—adds `classToAdd` to the `classList`. If it is already there, nothing happens
 * `remove('classToRemove')`—removes `classToRemove` from the `classList`. If it isn't there, nothing happens.
@@ -89,11 +93,15 @@ document.querySelector('someSelector').classList.toggle('classToToggle');
 ```
 
 ### Exercise 3
-Pre-made CSS classes to use: `hidden`, `transparent`, `fun`.
-* Variables are created (__declared__) using the `let` keyword, followed by another word which beocmes the variable's name.
+_Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
+* Variables are created (_declared_) using the `let` keyword, followed by another word which beocmes the variable's name.
 * Variables are start with an `undefined` value and are assigned values using the assignment operator, `=`.
-* Using a single statement to both declare a variable and assign it a value is called __initializing__:
+* Using a single statement to both declare a variable and assign it a value is called _initializing_:
 ```js
 let newVariable = valueOfVariable;
 ```
+
+### Exercise 4
+An _array_ is an ordered collection of data.
+*
 
