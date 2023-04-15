@@ -64,19 +64,21 @@
 
 ## JavaScript
 
+### Syntax & concepts
 
+### Exercises
 
-### Exercise 0
+#### Exercise 0
 ```js
 console.log('some message');
 ```
 
-### Exercise 1
+#### Exercise 1
 ```js
 document.querySelector('someSelector');
 ```
 
-### Exercise 2
+#### Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
 
 An element's `classList` property contains a list of its classes.
@@ -92,7 +94,7 @@ document.querySelector('someSelector').classList.remove('classToRemove');
 document.querySelector('someSelector').classList.toggle('classToToggle');
 ```
 
-### Exercise 3
+#### Exercise 3
 _Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
 * Variables are created (_declared_) using the `let` keyword, followed by another word which beocmes the variable's name.
 * Variables are start with an `undefined` value and are assigned values using the assignment operator, `=`.
@@ -101,7 +103,7 @@ _Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
 let newVariable = valueOfVariable;
 ```
 
-### Exercise 4
+#### Exercise 4
 An _array_ is an ordered collection of data.
 *
 
