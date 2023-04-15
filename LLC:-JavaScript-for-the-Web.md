@@ -130,7 +130,7 @@ someElement.addEventListener('click', listenerFunctionName)
 * Function creation:
 ```js
 function functionName (parameterA, parameterB, ...){
- function code
+ // function code
 }
 ```
 * `function`— JavaScript's keyword for declaring functions.
