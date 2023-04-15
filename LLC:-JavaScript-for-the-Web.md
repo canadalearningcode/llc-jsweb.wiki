@@ -85,4 +85,11 @@ document.querySelector('someSelector').classList.remove('classToRemove');
 document.querySelector('someSelector').classList.toggle('classToToggle');
 ```
 
+### Exercise 3
+* Variables are created (__declared__) using the `let` keyword, followed by another word which beocmes the variable's name.
+* Variables are start with an `undefined` value and are assigned values using the assignment operator, `=`.
+* Declaring a variable and assigning it a value in one statement is called __initializing__:
+```js
+let newVariable = valueOfVariable;
+```
 
