@@ -11,7 +11,7 @@
 
 ### HTML
 
-#### Syntax & concepts
+#### Syntax & Concepts
 
 * elements— web pages are made of elements which determine structure and content. There are over 100 different elements, some of which are listed below, separated into __content elements__ (elements for holding and presenting content) and __sectioning elements__ (elements for laying out a web page and grouping elements together). 
 * attributes— extra information describing an HTML element
@@ -40,7 +40,7 @@
 
 ### CSS
 
-#### Concepts
+#### Syntax & Concepts
 * `rule`— styling that is applied to an element.
 * `class`— styling that is applied to elements with a specified class, e.g.:
 ```css
@@ -56,3 +56,37 @@
 * `class`— a label for an element to distinguish it from other elements (syntax: `.className`).
 * `descendant`— an element contained inside another element (syntax: `parentElement descendantElement`), e.g.: 
   * `section header`— selects `header` elements that are inside `section` elements.
+
+***
+
+## JavaScript
+
+### Exercise 0
+```js
+console.log('some message');
+```
+
+### Exercise 1
+```js
+document.querySelector('someSelector');
+```
+
+### Exercise 2
+An element's `classList` property contains a list of its classes.
+```js
+document.querySelector('someSelector').classList;
+```
+* `add('classToAdd')`
+```js
+document.querySelector('someSelector').classList.add('classToAdd');
+```
+* `remove('classToRemove')`
+```js
+document.querySelector('someSelector').classList.remove('classToRemove');
+```
+* `toggle('classToToggle')`
+```js
+document.querySelector('someSelector').classList.toggle('classToToggle');
+```
+
+
