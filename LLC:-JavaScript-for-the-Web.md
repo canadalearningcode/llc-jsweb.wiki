@@ -109,6 +109,8 @@ An _array_ is an ordered collection of data. A `NodeList` isn't an array, but it
 * `myArray[index]`— retrieves an element from `myArray` in the position specified specified by `index` inside the square brackets (`[]`)
 
 ### Exercise 5
+_Pre-made CSS classes: `message`, `reveal`
+
 `for` loop syntax to loop through an array or list (e.g., `myArray`):
 ```js
 for (let index = 0; index < myArray.length; index = index + 1) {
