@@ -1,14 +1,16 @@
-## Exercise 0
+## Part I
+
+### Exercise 0
 ```js
 console.log('some message');
 ```
 
-## Exercise 1
+### Exercise 1
 ```js
 document.querySelector('someSelector');
 ```
 
-## Exercise 2
+### Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
 
 An element's `classList` property contains a list of its classes.
@@ -24,7 +26,7 @@ document.querySelector('someSelector').classList.remove('classToRemove');
 document.querySelector('someSelector').classList.toggle('classToToggle');
 ```
 
-## Exercise 3
+### Exercise 3
 _Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
 * Variables are created (_declared_) using the `let` keyword, followed by another word which beocmes the variable's name.
 * Variables are start with an `undefined` value and are assigned values using the assignment operator, `=`.
@@ -33,12 +35,12 @@ _Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
 let newVariable = valueOfVariable;
 ```
 
-## Exercise 4
+### Exercise 4
 An _array_ is an ordered collection of data. A `NodeList` isn't an array, but it behaves similarly enough for our purposes.
 * `document.querySelectorAll('someSelector')`
 * `myArray[index]`— retrieves an element from `myArray` in the position specified specified by `index` inside the square brackets (`[]`)
 
-## Exercise 5
+### Exercise 5
 _Pre-made CSS classes: `message`, `reveal`._
 
 `for` loop syntax to loop through an array or list (e.g., `myArray`):
@@ -48,10 +50,10 @@ for (let index = 0; index < myArray.length; index = index + 1) {
 }
 ```
 
-## Exercise 6
+### Exercise 6
 _Pre-made CSS classes: `is-collapsible`, `collapsible`._
 
-## Exercise 7
+### Exercise 7
 * Listeners are added to elements using the `addEventListener()` method of an element. For a mouse click listener (a `click` event), this typically looks like:
 ```js
 someElement.addEventListener('click', listenerFunctionName)
@@ -67,3 +69,6 @@ function functionName (parameterA, parameterB, ...){
 * `functionName`— the name of the function that's being created; used to run (_call_) the function.
 * `(parameterA, ....)`— information that the function needs to run properly.
 * `{ function code }`— code to run when the function is called.
+
+## Part 2
+COMING SOON
