@@ -70,5 +70,5 @@ function functionName (parameterA, parameterB, ...){
 * `(parameterA, ....)`— information that the function needs to run properly.
 * `{ function code }`— code to run when the function is called.
 
-## Part 2
+## Part II
 COMING SOON
