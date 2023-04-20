@@ -50,6 +50,11 @@ for (let index = 0; index < myArray.length; index = index + 1) {
 }
 ```
 
+
+
+## Part II
+_Full exercise listing coming soon_
+
 ### Exercise 6
 _Pre-made CSS classes: `is-collapsible`, `collapsible`._
 
@@ -69,6 +74,3 @@ function functionName (parameterA, parameterB, ...){
 * `functionName`— the name of the function that's being created; used to run (_call_) the function.
 * `(parameterA, ....)`— information that the function needs to run properly.
 * `{ function code }`— code to run when the function is called.
-
-## Part II
-COMING SOON
