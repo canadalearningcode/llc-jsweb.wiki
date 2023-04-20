@@ -73,6 +73,3 @@
 * Properties— Information related to an object. Accessing properties with dot notation: `objectName.propertyName`.
 * Functions— Instructions to execute. Using (calling) functions: `functionName()`.
 * Methods— Functions that are properties of objects. Using (calling) methods: `objectName.methodName()`.
-
-
-
