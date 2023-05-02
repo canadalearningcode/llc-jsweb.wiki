@@ -12,6 +12,9 @@ document.querySelector('someSelector');
 
 ### Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
+```js
+document.querySelector('someSelector').classList;
+```
 
 An element's `classList` property contains a list of its classes.
 * `add('classToAdd')`— adds `classToAdd` to the `classList`. If it is already there, nothing happens
@@ -19,8 +22,6 @@ An element's `classList` property contains a list of its classes.
 * `toggle('classToToggle')`— if `classToToggle` is in the `classList`, it is removed; if `classToToggle` isn't there, it is added.
 
 ```js
-document.querySelector('someSelector').classList;
-
 document.querySelector('someSelector').classList.add('classToAdd');
 document.querySelector('someSelector').classList.remove('classToRemove');
 document.querySelector('someSelector').classList.toggle('classToToggle');
