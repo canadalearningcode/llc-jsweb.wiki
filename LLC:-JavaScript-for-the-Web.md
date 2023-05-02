@@ -1,5 +1,7 @@
 ## Information
-* Current version: `2.0.0-a.2`
+### Current versions: 
+* Part 1: `2.0.0-b.1`
+* Part 2: `2.0.0-a.2`
 
 ### Links
 * Slides: [https://bit.ly/llc-jsweb](https://bit.ly/llc-jsweb)
