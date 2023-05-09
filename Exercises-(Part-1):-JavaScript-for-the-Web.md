@@ -18,11 +18,13 @@ _For this exercise, you will use `console.log()` and `document.querySelector()`â
 1. Select an element with the `dark` class. What is the value of its `id` property?
 1. Select a `p` (paragraph) element that's inside an element with ID `relaxing-images`. What is the value of its `innerText` property?
 
-<details><summary>Hint(s)</summary>
+<details>
+<summary>Hint(s)</summary>
 Selector hints:
 * Class selector: `.`<sub>dot</sub>`className`
 * Element selector: `#`<sub>hash</sub>`elementId`
 </details>
+
 ## Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
 ```js
