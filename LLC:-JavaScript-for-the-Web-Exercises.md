@@ -1,6 +1,11 @@
 ## Part I
 
 ### Exercise 0
+_Note:_ __JavaScript normally loads and runs when a web page loads.__ All of our JavaScript code will go in 👉 `script.js` 👈, a file that has already been setup to load when our project loads.
+In your code editor, re-open script.js if you closed it. Starting on a new/blank line below the code that's already written:
+1. __Use the `console` object's `log()` method, `console.log("...")`,__ to log the message `"Hello world!"`.
+1. __Open the console at the bottom of the preview pane__ and verify that your message was logged.
+1. __Modify your code__ from step 1 to log a new message of your choosing!
 ```js
 console.log('some message');
 ```
@@ -9,6 +14,14 @@ console.log('some message');
 ```js
 document.querySelector('someSelector');
 ```
+_For this exercise, you will use `console.log()` and `document.querySelector()`☝ to select specific DOM elements and read their properties._
+1. Select the `main` element. What is the value of its `childElementCount` property?
+1. Select an element with the `dark` class. What is the value of its `id` property?
+1. Select a `p` (paragraph) element that's inside an element with ID `relaxing-images`. What is the value of its `innerText` property?
+
+Selector hints:
+* Class selector: `.`<sub>dot</sub>`className`
+* Element selector: `#`<sub>hash</sub>`elementId`
 
 ### Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
