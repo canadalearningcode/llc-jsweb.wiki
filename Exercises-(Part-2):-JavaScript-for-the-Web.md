@@ -10,6 +10,7 @@ In this exercise, we will use a `for` loop to prepare our webpage for having `co
 
 ### Exercise 7
 For `section` elements that are `collapsible`, whether or not they are open or closed is based on the presence (or absence) of the `open` class on the __`section` element's `header` element__. 
+
 In this exercise, we will use event listeners to create usable buttons for the `collapsible` `section` elements. __Your task is as follows:__
 
 1. Create a callback function for `addEventListener()` that will `toggle()` the `open` class on the `currentTarget` of the event it is provided (e.g., `event.currentTarget`).
