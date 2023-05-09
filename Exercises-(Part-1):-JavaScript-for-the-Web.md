@@ -1,6 +1,4 @@
-## Part I
-
-### Exercise 0
+## Exercise 0
 _Note:_ __JavaScript normally loads and runs when a web page loads.__ All of our JavaScript code will go in 👉 `script.js` 👈, a file that has already been setup to load when our project loads.
 In your code editor, re-open script.js if you closed it. Starting on a new/blank line below the code that's already written:
 1. __Use the `console` object's `log()` method, `console.log("...")`,__ to log the message `"Hello world!"`.
@@ -10,7 +8,7 @@ In your code editor, re-open script.js if you closed it. Starting on a new/blank
 console.log('some message');
 ```
 
-### Exercise 1
+## Exercise 1
 ```js
 document.querySelector('someSelector');
 ```
@@ -23,7 +21,7 @@ Selector hints:
 * Class selector: `.`<sub>dot</sub>`className`
 * Element selector: `#`<sub>hash</sub>`elementId`
 
-### Exercise 2
+## Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
 ```js
 document.querySelector('someSelector').classList;
@@ -40,7 +38,7 @@ document.querySelector('someSelector').classList.remove('classToRemove');
 document.querySelector('someSelector').classList.toggle('classToToggle');
 ```
 
-### Exercise 3
+## Exercise 3
 _Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
 * Variables are created (_declared_) using the `let` keyword, followed by another word which beocmes the variable's name.
 * Variables are start with an `undefined` value and are assigned values using the assignment operator, `=`.
@@ -49,12 +47,12 @@ _Pre-made CSS classes to use: `hidden`, `transparent`, `fun`._
 let newVariable = valueOfVariable;
 ```
 
-### Exercise 4
+## Exercise 4
 An _array_ is an ordered collection of data. A `NodeList` isn't an array, but it behaves similarly enough for our purposes.
 * `document.querySelectorAll('someSelector')`
 * `myArray[index]`— retrieves an element from `myArray` in the position specified specified by `index` inside the square brackets (`[]`)
 
-### Exercise 5
+## Exercise 5
 _Pre-made CSS classes: `message`, `reveal`._
 
 `for` loop syntax to loop through an array or list (e.g., `myArray`):
