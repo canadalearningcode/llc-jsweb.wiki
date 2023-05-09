@@ -1,4 +1,5 @@
 ## Exercise 0
+### Instructions
 _Note:_ __JavaScript normally loads and runs when a web page loads.__ All of our JavaScript code will go in 👉 `script.js` 👈, a file that has already been setup to load when our project loads.
 In your code editor, re-open script.js if you closed it. Starting on a new/blank line below the code that's already written:
 1. __Use the `console` object's `log()` method, `console.log("...")`,__ to log the message `"Hello world!"`.
@@ -17,10 +18,11 @@ _For this exercise, you will use `console.log()` and `document.querySelector()`�
 1. Select an element with the `dark` class. What is the value of its `id` property?
 1. Select a `p` (paragraph) element that's inside an element with ID `relaxing-images`. What is the value of its `innerText` property?
 
+<details><summary>Hint(s)</summary>
 Selector hints:
 * Class selector: `.`<sub>dot</sub>`className`
 * Element selector: `#`<sub>hash</sub>`elementId`
-
+</details>
 ## Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
 ```js
