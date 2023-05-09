@@ -63,6 +63,12 @@ for (let index = 0; index < myArray.length; index = index + 1) {
  // code to repeat
 }
 ```
+In this exercise, we will use a `for` loop to reveal a __HIDDEN MESSAGE__ on this web page! _First, comment out any code from previous exercises._ __Now:__
+1. The words of the __HIDDEN MESSAGE__ are spread through the page's `section` elements, but they __all__ have the `message` class.
+1. Use `let` to declare a variable named `words`. 
+1. Assign `words` the result of a `querySelectorAll()` that would match all the hidden words.
+1. Using a `for` loop, `add()` the reveal class to each element in your `words` variable.
+1. _Read the HIDDEN MESSAGE! : )_
 
 
 
@@ -71,8 +77,24 @@ _Full exercise listing coming soon_
 
 ### Exercise 6
 _Pre-made CSS classes: `is-collapsible`, `collapsible`._
+```js
+ for (initialization; condition; afterthought) { ... }
+```
+This webpage has a number of `section` elements that have been marked with the class `is-collapsible` to signal that they are compatible with this behaviour.
+In this exercise, we will use a `for` loop to prepare our webpage for having `collapsible` `section` elements.
+1. _Open your `script.js` file and comment out any code from previous exercises._ We will be building on our new JavaScript code.
+1. __Select _all_ elements__ with the `is-collapsible` class, store the result in a variable, and use a `for` loop to `add()` the `collapsible` class to each selected element.
 
 ### Exercise 7
+For `section` elements that are `collapsible`, whether or not they are open or closed is based on the presence (or absence) of the `open` class on the __`section` element's `header` element__. 
+In this exercise, we will use event listeners to create usable buttons for the `collapsible` `section` elements. __Your task is as follows:__
+
+1. Create a callback function for `addEventListener()` that will `toggle()` the `open` class on the `currentTarget` of the event it is provided (e.g., `event.currentTarget`).
+1. Select all `header` elements that are descendant of elements with the `collapsible` class and store them in a variable. _Hint:__ _Descendant selectors follow the pattern `.className elementName`_
+1. Add a `'click'` event listener to each of these elements, providing the callback function you created above as the listener function.
+
+Hints:
+
 * Listeners are added to elements using the `addEventListener()` method of an element. For a mouse click listener (a `click` event), this typically looks like:
 ```js
 someElement.addEventListener('click', listenerFunctionName)
