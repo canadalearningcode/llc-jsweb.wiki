@@ -45,7 +45,7 @@
 
 ## CSS
 
-#### Syntax & Concepts
+### Syntax & Concepts
 * `rule`— styling that is applied to an element.
 * `class`— styling that is applied to elements with a specified class, e.g.:
 ```css
