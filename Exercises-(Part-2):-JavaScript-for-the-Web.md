@@ -3,12 +3,18 @@ _Pre-made CSS classes: `is-collapsible`, `collapsible`._
 ```js
  for (initialization; condition; afterthought) { ... }
 ```
+
+## Instructions
+
 This webpage has a number of `section` elements that have been marked with the class `is-collapsible` to signal that they are compatible with this behaviour.
 In this exercise, we will use a `for` loop to prepare our webpage for having `collapsible` `section` elements.
 1. _Open your `script.js` file and comment out any code from previous exercises._ We will be building on our new JavaScript code.
 1. __Select _all_ elements__ with the `is-collapsible` class, store the result in a variable, and use a `for` loop to `add()` the `collapsible` class to each selected element.
 
 # Exercise 7
+
+## Instructions
+
 For `section` elements that are `collapsible`, whether or not they are open or closed is based on the presence (or absence) of the `open` class on the __`section` element's `header` element__. 
 
 In this exercise, we will use event listeners to create usable buttons for the `collapsible` `section` elements. __Your task is as follows:__
@@ -43,12 +49,18 @@ function functionName (parameterA, parameterB, ...){
 </details>
 
 # Exercise 8
+
+## Instructions
+
 The `section` that contains the elements needed for next exercise's image slideshow is currently hidden. To prepare your webpage for the next exercise, and as a review of some of the things we've covered, __your task is as follows:__
 * Select the element with ID `'relaxing-images'` and `remove()` the `hidden` class from it. This element contains everything needed for the slideshow feature.
 
 _That's it for this exercise!_ 🎉
 
 # Exercise 9
+
+## Instructions
+
 The slide show's initial state should display the element with the first image and hide all other elements. _To get the slideshow ready for use, **your task is as follows:**_
 1. Inside this section, the slideshow images are each a list item (`li`) element, they are all contained in an element with the `carousel-list` class. 
 1. Create a variable named `imgs` to save this collection.
@@ -66,6 +78,8 @@ _The selector: `'.carousel-list li'` matches the appropriate list item elements 
 </details>
 
 # Exercise 10
+
+## Instructions
 
 _Building on your code from Exercise 9:_
 
