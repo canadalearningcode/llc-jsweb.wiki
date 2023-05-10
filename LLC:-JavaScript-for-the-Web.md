@@ -1,22 +1,22 @@
-## Information
-### Current versions: 
+# Information
+## Current versions 
 * Part 1: `2.0.0-b.1`
 * Part 2: `2.0.0-a.2`
 
-### Links
+## Links
 * Slides: [https://bit.ly/llc-jsweb](https://bit.ly/llc-jsweb)
 * IDE / Learner project: [https://bit.ly/llc-jsweb-ide](https://bit.ly/llc-jsweb-ide)
 * Finished project: [https://bit.ly/llc-jsweb-demo](https://bit.ly/llc-jsweb-demo)
 * Learner references (this page): [https://bit.ly/llc-jsweb-refs](https://bit.ly/llc-jsweb-refs)
 
-### Extras
+## Extras
 * DOM Visualizer: [https://codepen.io/clcjonathan/pen/NWOGZGL](https://codepen.io/clcjonathan/pen/NWOGZGL)
 
-## Learner Language References
+# Learner Language References
 
-### HTML
+## HTML
 
-#### Syntax & Concepts
+### Syntax & Concepts
 
 * elements— web pages are made of elements which determine structure and content. There are over 100 different elements, some of which are listed below, separated into __content elements__ (elements for holding and presenting content) and __sectioning elements__ (elements for laying out a web page and grouping elements together). 
 * attributes— extra information describing an HTML element
@@ -26,7 +26,7 @@
 <section id="using-css" class="is-collapsible"> ... </section>
 ```
 
-#### Content elements
+### Content elements
 
 * `h1`, `h2`, `h3`— first, second, and third level headings (page and section titles).
 * `p`— a container for text (short for 'paragraph' but can be any block of text).
@@ -35,7 +35,7 @@
   * `li`— individual list items in a list.
 * `img`— an element for displaying images
 
-#### Sectioning elements
+### Sectioning elements
 
 * `header`— a container for the header of a web page or of a section on a web page.
 * `section`— a container to group together related content and elements.
@@ -43,7 +43,7 @@
 
 ***
 
-### CSS
+## CSS
 
 #### Syntax & Concepts
 * `rule`— styling that is applied to an element.
@@ -55,7 +55,7 @@
 }
 ```
 
-#### Selectors
+### Selectors
 * `element type`— the name of the element (syntax: `elementName`, e.g.: `h2`, `section`)
 * `id`— a unique identifier for an element (syntax: `#elementId`).
 * `class`— a label for an element to distinguish it from other elements (syntax: `.className`).
@@ -67,9 +67,9 @@
 
 ***
 
-### JavaScript
+## JavaScript
 
-#### Syntax & concepts
+### Syntax & concepts
 
 * Objects— Collections of related information and functions.
 * Properties— Information related to an object. Accessing properties with dot notation: `objectName.propertyName`.
