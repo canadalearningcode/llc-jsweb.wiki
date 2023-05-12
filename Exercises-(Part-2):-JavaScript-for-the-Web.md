@@ -114,3 +114,25 @@ function goToNextSibling(event) {
 };
 document.querySelector('.carousel-list').addEventListener('click', goToNextSibling);
 ```
+
+# Exercise 11
+
+## Instructions
+Let's put conditional statements to use. _Your task is to fill in the `else` block in the `goToNextSibling` function, below:_
+
+```js
+function goToNextSibling(event) {
+  currentImg.classList.add('hidden');
+  if (currentImg.nextElementSibling) {
+    currentImg.nextElementSibling.classList.remove('hidden');
+    currentImg = currentImg.nextElementSibling;
+  } else {
+    // your code goes here!
+  }
+}
+```
+
+First sibling element: 
+```js
+currentImg.parentElement.firstElementChild
+```
