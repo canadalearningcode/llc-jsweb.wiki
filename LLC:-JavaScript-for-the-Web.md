@@ -4,7 +4,13 @@
 * Part 2: `2.0.0-a.2`
 
 ## Links
-* Slides: [https://bit.ly/llc-jsweb](https://bit.ly/llc-jsweb)
+* Slides: 
+
+  Part | Link
+  --- | ---
+  Part 1 | [https://bit.ly/llc-jsweb1](https://bit.ly/llc-jsweb1)
+  Part 2 | [https://bit.ly/llc-jsweb2](https://bit.ly/llc-jsweb2)
+
 * IDE / Learner project: [https://bit.ly/llc-jsweb-ide](https://bit.ly/llc-jsweb-ide)
 * Finished project: [https://bit.ly/llc-jsweb-demo](https://bit.ly/llc-jsweb-demo)
 * Learner references (this page): [https://bit.ly/llc-jsweb-refs](https://bit.ly/llc-jsweb-refs)
