@@ -123,11 +123,16 @@ Let's put conditional statements to use. _Your task is to fill in the `else` blo
 ```js
 function goToNextSibling(event) {
   currentImg.classList.add('hidden');
-  if (currentImg.nextElementSibling) {
+
+  if (currentImg.nextElementSibling) { // <-- this line has been added for you
+
     currentImg.nextElementSibling.classList.remove('hidden');
     currentImg = currentImg.nextElementSibling;
-  } else {
+
+  } else { // <-- this line has been added for you
+
     // your code goes here!
+
   }
 }
 ```
