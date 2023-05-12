@@ -1,3 +1,16 @@
+# Warm-up 1
+## Instructions
+
+_In your script.js file:_
+1. Using `let`, declare a variable named `mainTitle`.
+1. Using `document.querySelector()`, select a level 1 heading element (`h1`) and store it in `mainTitle`.
+1. Using `console.log()`, print out the value of the `h1` element's `innerText` property.
+1. `add()` the picked class to the `h1` element's `classList`.
+1. _NEW: What happens if you assign (`=`) a new value to the `innerText` property?_
+
+# Warm-up 2
+`Placeholder`
+
 # Exercise 6
 _Pre-made CSS classes: `is-collapsible`, `collapsible`._
 ```js
