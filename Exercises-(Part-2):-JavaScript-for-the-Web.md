@@ -9,7 +9,17 @@ _In your script.js file:_
 1. _NEW: What happens if you assign (`=`) a new value to the `innerText` property?_
 
 # Warm-up 2
-`Placeholder`
+
+_Consider the following array:_
+
+```js
+let warmupArray = [ 'waffle', 'flapjack', 'pancake',
+	'crêpe', 'hotcake', 'griddle cake', 'blintz' ];
+```
+
+1. What is the element at index `4`? How can we access it using bracket notation?
+1. What is the index of `'waffle'`?
+1. What is the index of `'blintz'`? How can we express it using `warmupArray`'s `length` property?
 
 # Exercise 6
 _Pre-made CSS classes: `is-collapsible`, `collapsible`._
