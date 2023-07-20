@@ -66,6 +66,7 @@ Selector hints:
 ```js
 "Hi! I'm <span class='big'>name</span> and I'm learning <em>JavaScript!</em>"
 ```
+_Note: manual line breaks can be inserted using `\n` for `innerText` and `<br>` for `innerHTML`._
 
 
 </details>
