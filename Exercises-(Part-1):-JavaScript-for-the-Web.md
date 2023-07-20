@@ -35,6 +35,20 @@ Selector hints:
 
 </details>
 
+# Exercise 1.5
+
+## Instructions
+
+```js
+document.querySelector('selector').someProperty = 'value';
+```
+_Use the assignment operator `=` to change properties of DOM elements._
+
+1. Select an `h1` element and set its `innerText` property to `"Hi! I'm <name> and I'm learning JavaScript."`
+2. Repeat step 1 for an `h2` element, using your own message. _Hint: Don't forget the quotation marks (`"..."`)!_
+* _Bonus 1:_ Select an `img` (image) element inside an element with ID `html-basics` and set its `src` property to `"https://picsum.photos/200"`.
+* _Bonus 2:_ For step 1, change the `innerHTML` property (instead of `innerText`) and wrap your name in `<span class="big">...</span>` or `<em>...</em>` tags, e.g., `"Hi! I'm <em>name</em>..."`
+
 # Exercise 2
 _Pre-made CSS classes to use: `picked`, `hidden`, `fun`._
 
