@@ -37,7 +37,7 @@
 * `h1`, `h2`, `h3`— first, second, and third level headings (page and section titles).
 * `p`— a container for text (short for 'paragraph' but can be any block of text).
 * `span`, `mark`, `strong`, `em`— selection of text within a larger block to highlight, emphasize, or modify it.
-* `ul`— conatiner for an unordered (bulleted) list
+* `ul`— container for an unordered (bulleted) list
   * `li`— individual list items in a list.
 * `img`— an element for displaying images
 
